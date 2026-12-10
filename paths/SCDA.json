@@ -1003,5 +1003,10 @@
     "hash": "0170F9BF0D339266",
     "path": "[assembly:/runtimeresources/scatter/_knt/scenes/missions/lotus_training/segment_lotus_12_ctf/scattercontainer_grass_02_032dcd9cae9946a2bb0b2827524a09bc.scatterdata].scatterdata",
     "gameFlags": 1
+  },
+  {
+    "hash": "01FD33AC4CDD5F1C",
+    "path": "",
+    "gameFlags": 1
   }
 ]

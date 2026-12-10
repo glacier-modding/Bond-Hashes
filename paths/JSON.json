@@ -1133,5 +1133,25 @@
     "hash": "01B040E5A34A44F0",
     "path": "[assembly:/_knt/online/default/cloudstorage/resources/menusystem/deprecated/elements/settings/graphics/items/chromaticabberation_enable_data.json].json",
     "gameFlags": 1
+  },
+  {
+    "hash": "01C80D275D639EE6",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "010FD694AD0D896D",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0151BA00CD461B9D",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01F66AD7E9C5F68E",
+    "path": "",
+    "gameFlags": 1
   }
 ]

@@ -513,5 +513,30 @@
     "hash": "0129C2F53E71A684",
     "path": "[assembly:/_knt/ui/enums/subtitletype.enumtype].enumtype",
     "gameFlags": 1
+  },
+  {
+    "hash": "01D145C8081A5685",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01EBD85ADC8081A9",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "017AC723553399D5",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01923E40A293D617",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01E2418D2DB2CCDC",
+    "path": "",
+    "gameFlags": 1
   }
 ]

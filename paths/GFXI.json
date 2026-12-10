@@ -14313,5 +14313,475 @@
     "hash": "010A83BBA2007927",
     "path": "[assembly:/_knt/online/default/cloudstorage/resources/images/tacticalsims/unlockables/outfit_midnight_recon.png].gfx",
     "gameFlags": 1
+  },
+  {
+    "hash": "01368E4F0C2C8A11",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014E5A58C32697A4",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01FF34CC2DD35B50",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012D99D6B9451251",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01BF5471E98DB515",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0121F567353C4F34",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01AC08F52514CFA5",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014D3753B53126B9",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01B04B0010F4DCE9",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "013DF1D13DFAD128",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0146E65FC3BB489A",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01DD1DDDE266FEF9",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01C4C6772822D184",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01C9A31F5330F222",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "016632D7CF6B94AA",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "011747A5F65A49FD",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0182448EA8994438",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "015E232E3EF86B5D",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0101910A6D2C6767",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01EDCC263CEB5A00",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012EBB8E6029EAE5",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01146BD0E1CFC732",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0135EDDB0B6E755F",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01913F6E27BACECE",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014E527A3A589C78",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01192F2E8E649BFE",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0148A95332329B25",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0186ABD50B402D3F",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018828FB4612A698",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "013CA4E68042AE80",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01D759A359775A41",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018640AC6F5C0E77",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0135CAB14FE9FA55",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01C8CE23AEB98471",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01A52273DCE7EEA3",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01254169C0A94CA3",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014E805E80EC6587",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "016CD6D98AC8C0BC",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01FC1E80564E44B0",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "010D717FBB6FE93D",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0154B9153C1A65B2",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01572D9B100903BA",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01CC6A9683919B4A",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01715936B92B3C53",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01DC7FF3EF8B9DBA",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014E7B0B363EE2FE",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01B283D938039455",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014E4BAC7F9745EE",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "016D6BD3BC029A77",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01ED173883C4B942",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01A1341E0BE607B2",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01FEE202A06522B1",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012205D1195E2B50",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "010487F3B9B89435",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012BB4DBCBFAF284",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0159B9354193EA8F",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012B59F7143DCA02",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018755D38EE94DE0",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01E6F14912C81454",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01AA08213020CAF4",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "012A9305C43A06DC",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01BF1DEAE641C048",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0128D12386062358",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01B8B7CA9A09F3D8",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018E32F020ACEDBC",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01EB51A272D111EC",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01DC17CEB4898152",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018AF7FF8D43498C",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "011EE8EDAB53087B",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "018DDC8CBB717AF6",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0126A2E747961F4F",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0110F5EFE7CD22BF",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01B573E0DB94C504",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01618FBF3BE8124D",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01D8B6EE8A6B942E",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01C3B102D6D87E14",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "014464CD3BBCEF33",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "017B743A498B7680",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01584FC4D15FB859",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "011C45DB04E0FFA4",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01C47621A1539501",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0199544AF439A975",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01CC70760AFFCB70",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "017F3680C35443B0",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01422853F3DC6C1F",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01B554F8D787AC13",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "017752C71BC93942",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01E4C57FC3DF5DA9",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01E86908FB9F6D22",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0136D7DAA19C70CA",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0151B8BBC07B9091",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01CF098987443771",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "01F401F99E9D3E7B",
+    "path": "",
+    "gameFlags": 1
+  },
+  {
+    "hash": "0120F5B3D4174853",
+    "path": "",
+    "gameFlags": 1
   }
 ]
